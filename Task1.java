@@ -1,7 +1,6 @@
 import java.util.NoSuchElementException;
 import java.util.Scanner;
 
-// Task 1. Input: n, then n locker sizes.
 public class Task1 {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);

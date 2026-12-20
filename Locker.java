@@ -42,8 +42,6 @@ public class Locker {
         owner = null;
         return result;
     }
-
-    // Free liters inside the locker (the whole size if the locker is free).
     public int getEmptySpace() {
         if (isFree()) {
             return size;

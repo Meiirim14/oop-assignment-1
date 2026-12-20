@@ -1,8 +1,7 @@
-// Reads one text command, calls the classes and returns the text to print.
-// All rules live in Student, Locker and LockerRoom.
+
 public class CommandHandler {
     private LockerRoom room;
-    private boolean extended; // true: also "where" and "report" (Task 3)
+    private boolean extended;
 
     public CommandHandler(LockerRoom room, boolean extended) {
         this.room = room;

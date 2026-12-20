@@ -1,6 +1,5 @@
 import java.util.Scanner;
 
-// Task 2. Commands: put <name> <bag>, take <name>, status, exit.
 public class Task2 {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);

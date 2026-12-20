@@ -1,5 +1,3 @@
-// Task 5. Every test starts with the standard room (10, 20, 20, 30, 50, 80).
-// The result of a test is compared with the LAST line printed by the LAST command.
 public class Task5 {
     private static int number = 0;
     private static int passed = 0;
